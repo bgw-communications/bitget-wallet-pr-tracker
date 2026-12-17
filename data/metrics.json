@@ -1,172 +1,171 @@
 {
-  "generated_at": "2026-12-16T12:08:54.681141+00:00",
+  "generated_at": "2026-12-17T06:57:35.826666+00:00",
   "time_window": "QTD from 2026-04-01",
   "qtd_start": "2026-04-01",
-  "total_articles": 327,
-  "rss_articles": 327,
+  "total_articles": 333,
+  "rss_articles": 333,
   "google_news_articles": 0,
   "meltwater_articles": 0,
-  "total_mentions": 327,
+  "total_mentions": 333,
   "wallets_tracked": 6,
   "primary_brand": "Bitget Wallet",
   "brands": [
     {
       "brand": "Bitget Wallet",
-      "mentions": 71,
-      "sov": 21.71,
+      "mentions": 70,
+      "sov": 21.02,
       "rank": 2,
       "color": "#00f0b5",
       "sentiment": {
-        "Positive": 42,
-        "Neutral": 25,
+        "Neutral": 23,
+        "Positive": 43,
         "Negative": 4
       },
       "top_narrative": "General wallet coverage"
     },
     {
       "brand": "MetaMask",
-      "mentions": 122,
-      "sov": 37.31,
+      "mentions": 126,
+      "sov": 37.84,
       "rank": 1,
       "color": "#f6851b",
       "sentiment": {
-        "Neutral": 89,
-        "Positive": 30,
-        "Negative": 3
+        "Neutral": 90,
+        "Positive": 34,
+        "Negative": 2
       },
       "top_narrative": "General wallet coverage"
     },
     {
       "brand": "Trust Wallet",
-      "mentions": 67,
-      "sov": 20.49,
+      "mentions": 69,
+      "sov": 20.72,
       "rank": 3,
       "color": "#3375bb",
       "sentiment": {
         "Neutral": 42,
-        "Positive": 13,
-        "Negative": 12
+        "Positive": 14,
+        "Negative": 13
       },
       "top_narrative": "General wallet coverage"
     },
     {
       "brand": "Phantom Wallet",
-      "mentions": 25,
-      "sov": 7.65,
+      "mentions": 23,
+      "sov": 6.91,
       "rank": 5,
       "color": "#ab9ff2",
       "sentiment": {
-        "Neutral": 14,
+        "Neutral": 12,
         "Positive": 11
       },
       "top_narrative": "General wallet coverage"
     },
     {
       "brand": "OKX Wallet",
-      "mentions": 6,
-      "sov": 1.83,
+      "mentions": 7,
+      "sov": 2.1,
       "rank": 6,
       "color": "#ffffff",
       "sentiment": {
-        "Neutral": 4,
+        "Neutral": 5,
         "Positive": 2
       },
       "top_narrative": "General wallet coverage"
     },
     {
       "brand": "Coinbase Wallet / Base App",
-      "mentions": 36,
-      "sov": 11.01,
+      "mentions": 38,
+      "sov": 11.41,
       "rank": 4,
       "color": "#0052ff",
       "sentiment": {
-        "Positive": 6,
-        "Neutral": 29,
+        "Neutral": 30,
+        "Positive": 7,
         "Negative": 1
       },
-      "top_narrative": "Onchain trading / swaps"
+      "top_narrative": "General wallet coverage"
     }
   ],
   "sentiment": {
-    "Neutral": 203,
-    "Positive": 104,
+    "Neutral": 202,
+    "Positive": 111,
     "Negative": 20
   },
   "primary_sentiment": {
-    "Positive": 42,
-    "Neutral": 25,
+    "Neutral": 23,
+    "Positive": 43,
     "Negative": 4
   },
   "narratives": {
-    "General wallet coverage": 145,
-    "Crypto card": 19,
-    "Onchain trading / swaps": 43,
-    "AI / agentic finance": 38,
-    "Prediction markets": 6,
-    "Stablecoin payments": 4,
-    "Security": 35,
     "QR payments": 16,
-    "Self-custody": 8,
-    "Regulation": 5,
+    "General wallet coverage": 148,
+    "Onchain trading / swaps": 42,
+    "Crypto card": 18,
+    "Stablecoin payments": 6,
+    "AI / agentic finance": 40,
+    "Prediction markets": 7,
+    "Security": 35,
+    "Self-custody": 9,
+    "Regulation": 4,
     "RWA / tokenized assets": 6,
     "Wallet UX": 2
   },
   "narrative_by_brand": {
     "Bitget Wallet": {
       "Crypto card": 12,
-      "General wallet coverage": 25,
-      "Stablecoin payments": 3,
-      "Onchain trading / swaps": 9,
+      "Stablecoin payments": 5,
+      "General wallet coverage": 23,
+      "Onchain trading / swaps": 8,
       "AI / agentic finance": 5,
-      "Security": 7,
+      "Security": 6,
       "QR payments": 3,
       "RWA / tokenized assets": 4,
       "Regulation": 2,
-      "Prediction markets": 1
+      "Prediction markets": 2
     },
     "MetaMask": {
+      "QR payments": 5,
       "General wallet coverage": 66,
-      "Onchain trading / swaps": 7,
-      "AI / agentic finance": 21,
+      "Onchain trading / swaps": 10,
+      "AI / agentic finance": 23,
       "Prediction markets": 1,
-      "QR payments": 4,
-      "Crypto card": 5,
+      "Crypto card": 4,
       "Stablecoin payments": 1,
-      "Security": 13,
+      "Security": 12,
+      "Self-custody": 2,
       "Wallet UX": 1,
-      "Self-custody": 1,
-      "Regulation": 2
+      "Regulation": 1
     },
     "Trust Wallet": {
-      "General wallet coverage": 26,
-      "AI / agentic finance": 6,
-      "Security": 12,
+      "General wallet coverage": 28,
+      "AI / agentic finance": 5,
+      "Security": 14,
       "QR payments": 5,
       "Crypto card": 1,
-      "Onchain trading / swaps": 9,
+      "Onchain trading / swaps": 8,
       "Self-custody": 6,
       "RWA / tokenized assets": 2
     },
     "Phantom Wallet": {
       "Crypto card": 1,
-      "Onchain trading / swaps": 4,
+      "Onchain trading / swaps": 3,
       "General wallet coverage": 11,
       "Security": 2,
       "Prediction markets": 4,
       "AI / agentic finance": 1,
-      "QR payments": 1,
       "Self-custody": 1
     },
     "OKX Wallet": {
-      "General wallet coverage": 4,
+      "General wallet coverage": 5,
       "Onchain trading / swaps": 1,
       "Wallet UX": 1
     },
     "Coinbase Wallet / Base App": {
+      "AI / agentic finance": 6,
       "QR payments": 3,
-      "Onchain trading / swaps": 13,
-      "General wallet coverage": 13,
-      "AI / agentic finance": 5,
+      "Onchain trading / swaps": 12,
+      "General wallet coverage": 15,
       "Regulation": 1,
       "Security": 1
     }
@@ -178,14 +177,14 @@
     },
     {
       "keyword": "binance",
+      "count": 56
+    },
+    {
+      "keyword": "briefing",
       "count": 52
     },
     {
       "keyword": "consensy",
-      "count": 52
-    },
-    {
-      "keyword": "briefing",
       "count": 50
     },
     {
@@ -193,7 +192,11 @@
       "count": 48
     },
     {
-      "keyword": "card",
+      "keyword": "trading",
+      "count": 44
+    },
+    {
+      "keyword": "bitcoin",
       "count": 44
     },
     {
@@ -205,39 +208,31 @@
       "count": 42
     },
     {
-      "keyword": "trading",
-      "count": 42
-    },
-    {
-      "keyword": "bitcoin",
-      "count": 42
+      "keyword": "card",
+      "count": 38
     },
     {
       "keyword": "security",
-      "count": 40
+      "count": 38
     },
     {
       "keyword": "adds",
       "count": 34
     },
     {
-      "keyword": "solana",
-      "count": 30
-    },
-    {
-      "keyword": "money",
-      "count": 30
-    },
-    {
-      "keyword": "user",
+      "keyword": "payment",
       "count": 28
     },
     {
-      "keyword": "transfer",
-      "count": 26
+      "keyword": "solana",
+      "count": 28
     },
     {
-      "keyword": "staking",
+      "keyword": "money",
+      "count": 28
+    },
+    {
+      "keyword": "user",
       "count": 26
     },
     {
@@ -245,11 +240,7 @@
       "count": 26
     },
     {
-      "keyword": "yahoo",
-      "count": 26
-    },
-    {
-      "keyword": "network",
+      "keyword": "deposit",
       "count": 24
     },
     {
@@ -261,19 +252,31 @@
       "count": 24
     },
     {
-      "keyword": "deposit",
+      "keyword": "yahoo",
       "count": 24
     },
     {
-      "keyword": "payment",
+      "keyword": "transfer",
       "count": 24
     },
     {
-      "keyword": "incident",
+      "keyword": "staking",
       "count": 24
     },
     {
-      "keyword": "validator",
+      "keyword": "split",
+      "count": 24
+    },
+    {
+      "keyword": "tradingview",
+      "count": 22
+    },
+    {
+      "keyword": "network",
+      "count": 22
+    },
+    {
+      "keyword": "cryptonew",
       "count": 22
     },
     {
@@ -281,15 +284,11 @@
       "count": 22
     },
     {
-      "keyword": "split",
+      "keyword": "incident",
       "count": 22
     },
     {
-      "keyword": "tokenized",
-      "count": 22
-    },
-    {
-      "keyword": "stock",
+      "keyword": "support",
       "count": 20
     },
     {
@@ -297,7 +296,11 @@
       "count": 20
     },
     {
-      "keyword": "support",
+      "keyword": "agent",
+      "count": 20
+    },
+    {
+      "keyword": "validator",
       "count": 20
     },
     {
@@ -305,19 +308,19 @@
       "count": 20
     },
     {
-      "keyword": "complete",
+      "keyword": "ethereum",
       "count": 20
     },
     {
+      "keyword": "your",
+      "count": 19
+    },
+    {
+      "keyword": "stock",
+      "count": 18
+    },
+    {
       "keyword": "bring",
-      "count": 18
-    },
-    {
-      "keyword": "tradingview",
-      "count": 18
-    },
-    {
-      "keyword": "coinlaw",
       "count": 18
     },
     {
@@ -325,23 +328,19 @@
       "count": 18
     },
     {
-      "keyword": "ethereum",
+      "keyword": "complete",
       "count": 18
     },
     {
-      "keyword": "your",
-      "count": 17
-    },
-    {
-      "keyword": "cryptoticker",
-      "count": 16
-    },
-    {
-      "keyword": "cryptonew",
-      "count": 16
+      "keyword": "tokenized",
+      "count": 18
     },
     {
       "keyword": "dollar",
+      "count": 16
+    },
+    {
+      "keyword": "coinlaw",
       "count": 16
     },
     {
@@ -357,10 +356,6 @@
       "count": 16
     },
     {
-      "keyword": "hyperliquid",
-      "count": 16
-    },
-    {
       "keyword": "become",
       "count": 15
     },
@@ -369,7 +364,11 @@
       "count": 15
     },
     {
-      "keyword": "fees",
+      "keyword": "direct",
+      "count": 14
+    },
+    {
+      "keyword": "globenewswire",
       "count": 14
     }
   ],
@@ -377,23 +376,19 @@
     "Bitget Wallet": [
       {
         "keyword": "card",
-        "count": 28
+        "count": 24
       },
       {
         "keyword": "account",
-        "count": 22
+        "count": 24
+      },
+      {
+        "keyword": "payment",
+        "count": 20
       },
       {
         "keyword": "stablecoin",
         "count": 18
-      },
-      {
-        "keyword": "payment",
-        "count": 18
-      },
-      {
-        "keyword": "expand",
-        "count": 16
       },
       {
         "keyword": "newspaper",
@@ -404,35 +399,35 @@
         "count": 16
       },
       {
-        "keyword": "tokenized",
-        "count": 16
-      },
-      {
         "keyword": "globenewswire",
         "count": 14
       },
       {
-        "keyword": "trading",
+        "keyword": "virtual",
         "count": 14
       },
       {
-        "keyword": "virtual",
-        "count": 12
+        "keyword": "expand",
+        "count": 14
       },
       {
         "keyword": "bitcoin",
         "count": 12
       },
       {
-        "keyword": "stock",
+        "keyword": "trading",
         "count": 12
       },
       {
-        "keyword": "adds",
-        "count": 10
+        "keyword": "tokenized",
+        "count": 12
       },
       {
         "keyword": "briefing",
+        "count": 10
+      },
+      {
+        "keyword": "cryptonew",
         "count": 10
       },
       {
@@ -440,11 +435,19 @@
         "count": 10
       },
       {
-        "keyword": "africa",
+        "keyword": "stock",
         "count": 10
       },
       {
+        "keyword": "reap",
+        "count": 8
+      },
+      {
         "keyword": "pluang",
+        "count": 8
+      },
+      {
+        "keyword": "adds",
         "count": 8
       },
       {
@@ -464,20 +467,20 @@
         "count": 8
       },
       {
-        "keyword": "daily",
-        "count": 8
-      },
-      {
-        "keyword": "user",
-        "count": 8
-      },
-      {
         "keyword": "cashback",
         "count": 8
       },
       {
-        "keyword": "hits",
+        "keyword": "africa",
         "count": 8
+      },
+      {
+        "keyword": "visa",
+        "count": 6
+      },
+      {
+        "keyword": "partner",
+        "count": 6
       },
       {
         "keyword": "support",
@@ -500,34 +503,30 @@
         "count": 6
       },
       {
+        "keyword": "cross-border",
+        "count": 6
+      },
+      {
         "keyword": "demand",
         "count": 6
       },
       {
         "keyword": "busines",
         "count": 6
-      },
-      {
-        "keyword": "cryptonew",
-        "count": 6
-      },
-      {
-        "keyword": "morph",
-        "count": 6
       }
     ],
     "MetaMask": [
       {
         "keyword": "consensy",
-        "count": 52
+        "count": 50
       },
       {
         "keyword": "finance",
-        "count": 38
+        "count": 40
       },
       {
         "keyword": "money",
-        "count": 30
+        "count": 28
       },
       {
         "keyword": "staking",
@@ -538,8 +537,8 @@
         "count": 24
       },
       {
-        "keyword": "validator",
-        "count": 22
+        "keyword": "split",
+        "count": 24
       },
       {
         "keyword": "infrastructure",
@@ -554,15 +553,31 @@
         "count": 22
       },
       {
-        "keyword": "split",
-        "count": 22
+        "keyword": "validator",
+        "count": 20
       },
       {
         "keyword": "account",
-        "count": 22
+        "count": 20
+      },
+      {
+        "keyword": "ethereum",
+        "count": 18
+      },
+      {
+        "keyword": "adds",
+        "count": 16
+      },
+      {
+        "keyword": "briefing",
+        "count": 16
       },
       {
         "keyword": "biggo",
+        "count": 16
+      },
+      {
+        "keyword": "trading",
         "count": 16
       },
       {
@@ -570,11 +585,15 @@
         "count": 16
       },
       {
-        "keyword": "ethereum",
-        "count": 16
+        "keyword": "agent",
+        "count": 14
       },
       {
-        "keyword": "briefing",
+        "keyword": "bitcoin",
+        "count": 14
+      },
+      {
+        "keyword": "binance",
         "count": 14
       },
       {
@@ -582,23 +601,11 @@
         "count": 13
       },
       {
-        "keyword": "adds",
-        "count": 12
+        "keyword": "your",
+        "count": 13
       },
       {
         "keyword": "defiant",
-        "count": 12
-      },
-      {
-        "keyword": "trading",
-        "count": 12
-      },
-      {
-        "keyword": "bitcoin",
-        "count": 12
-      },
-      {
-        "keyword": "card",
         "count": 12
       },
       {
@@ -610,19 +617,7 @@
         "count": 12
       },
       {
-        "keyword": "company",
-        "count": 12
-      },
-      {
-        "keyword": "binance",
-        "count": 12
-      },
-      {
         "keyword": "lubin",
-        "count": 11
-      },
-      {
-        "keyword": "your",
         "count": 11
       },
       {
@@ -630,15 +625,15 @@
         "count": 11
       },
       {
-        "keyword": "agent",
+        "keyword": "token",
         "count": 10
       },
       {
-        "keyword": "fees",
+        "keyword": "brazil",
         "count": 10
       },
       {
-        "keyword": "musd",
+        "keyword": "card",
         "count": 10
       },
       {
@@ -646,22 +641,30 @@
         "count": 10
       },
       {
+        "keyword": "company",
+        "count": 10
+      },
+      {
         "keyword": "yield",
         "count": 10
       },
       {
-        "keyword": "token",
+        "keyword": "direct",
         "count": 8
       },
       {
-        "keyword": "cryptoticker",
+        "keyword": "deposit",
         "count": 8
       }
     ],
     "Trust Wallet": [
       {
         "keyword": "token",
-        "count": 34
+        "count": 32
+      },
+      {
+        "keyword": "binance",
+        "count": 24
       },
       {
         "keyword": "convert",
@@ -672,12 +675,8 @@
         "count": 22
       },
       {
-        "keyword": "binance",
-        "count": 20
-      },
-      {
         "keyword": "briefing",
-        "count": 16
+        "count": 14
       },
       {
         "keyword": "tradingview",
@@ -704,23 +703,15 @@
         "count": 8
       },
       {
+        "keyword": "usdt",
+        "count": 8
+      },
+      {
         "keyword": "dollar",
         "count": 6
       },
       {
         "keyword": "tokenpost",
-        "count": 6
-      },
-      {
-        "keyword": "bstock",
-        "count": 6
-      },
-      {
-        "keyword": "stock",
-        "count": 6
-      },
-      {
-        "keyword": "trading",
         "count": 6
       },
       {
@@ -748,7 +739,7 @@
         "count": 6
       },
       {
-        "keyword": "usdt",
+        "keyword": "approval",
         "count": 6
       },
       {
@@ -784,38 +775,38 @@
         "count": 6
       },
       {
+        "keyword": "united",
+        "count": 4
+      },
+      {
+        "keyword": "state",
+        "count": 4
+      },
+      {
         "keyword": "blockwork",
         "count": 4
       },
       {
-        "keyword": "nigerian",
+        "keyword": "live",
         "count": 4
       },
       {
-        "keyword": "naira",
+        "keyword": "chart",
         "count": 4
       },
       {
-        "keyword": "united",
+        "keyword": "usdd",
         "count": 4
       }
     ],
     "Phantom Wallet": [
       {
         "keyword": "solana",
-        "count": 20
+        "count": 18
       },
       {
         "keyword": "prediction",
         "count": 10
-      },
-      {
-        "keyword": "complete",
-        "count": 6
-      },
-      {
-        "keyword": "binance",
-        "count": 6
       },
       {
         "keyword": "support",
@@ -834,19 +825,11 @@
         "count": 4
       },
       {
-        "keyword": "transfer",
-        "count": 4
-      },
-      {
         "keyword": "fees",
         "count": 4
       },
       {
         "keyword": "steady",
-        "count": 4
-      },
-      {
-        "keyword": "cryptoticker",
         "count": 4
       },
       {
@@ -863,6 +846,10 @@
       },
       {
         "keyword": "statistic",
+        "count": 4
+      },
+      {
+        "keyword": "binance",
         "count": 4
       },
       {
@@ -894,7 +881,15 @@
         "count": 4
       },
       {
+        "keyword": "complete",
+        "count": 4
+      },
+      {
         "keyword": "cashback100",
+        "count": 2
+      },
+      {
+        "keyword": "transfer",
         "count": 2
       },
       {
@@ -940,9 +935,17 @@
       {
         "keyword": "cryptonew",
         "count": 2
+      },
+      {
+        "keyword": "target",
+        "count": 2
       }
     ],
     "OKX Wallet": [
+      {
+        "keyword": "extension",
+        "count": 4
+      },
       {
         "keyword": "announcement",
         "count": 4
@@ -1004,10 +1007,6 @@
         "count": 2
       },
       {
-        "keyword": "extension",
-        "count": 2
-      },
-      {
         "keyword": "firefox",
         "count": 2
       },
@@ -1046,27 +1045,31 @@
       {
         "keyword": "login",
         "count": 2
+      },
+      {
+        "keyword": "corrupted",
+        "count": 2
+      },
+      {
+        "keyword": "browser",
+        "count": 2
       }
     ],
     "Coinbase Wallet / Base App": [
       {
-        "keyword": "hyperliquid",
+        "keyword": "rebrand",
         "count": 12
       },
       {
+        "keyword": "trading",
+        "count": 10
+      },
+      {
+        "keyword": "briefing",
+        "count": 10
+      },
+      {
         "keyword": "bitcoin",
-        "count": 10
-      },
-      {
-        "keyword": "adds",
-        "count": 10
-      },
-      {
-        "keyword": "rebrand",
-        "count": 10
-      },
-      {
-        "keyword": "finance",
         "count": 10
       },
       {
@@ -1074,16 +1077,20 @@
         "count": 10
       },
       {
-        "keyword": "briefing",
+        "keyword": "hyperliquid",
+        "count": 10
+      },
+      {
+        "keyword": "adds",
         "count": 8
       },
       {
-        "keyword": "trading",
+        "keyword": "finance",
         "count": 8
       },
       {
-        "keyword": "yahoo",
-        "count": 8
+        "keyword": "agent",
+        "count": 6
       },
       {
         "keyword": "deposit",
@@ -1110,7 +1117,7 @@
         "count": 6
       },
       {
-        "keyword": "perpetual",
+        "keyword": "yahoo",
         "count": 6
       },
       {
@@ -1142,19 +1149,11 @@
         "count": 4
       },
       {
-        "keyword": "agent",
-        "count": 4
-      },
-      {
         "keyword": "year",
         "count": 4
       },
       {
         "keyword": "unchainedcrypto",
-        "count": 4
-      },
-      {
-        "keyword": "coinlaw",
         "count": 4
       },
       {
@@ -1182,11 +1181,19 @@
         "count": 4
       },
       {
+        "keyword": "ends",
+        "count": 4
+      },
+      {
+        "keyword": "experiment",
+        "count": 4
+      },
+      {
         "keyword": "back",
         "count": 4
       },
       {
-        "keyword": "future",
+        "keyword": "perpetual",
         "count": 4
       }
     ]
@@ -1194,18 +1201,22 @@
   "top_sources": [
     [
       "Crypto Briefing",
-      25
+      26
     ],
     [
       "Binance",
-      18
+      20
     ],
     [
       "Yahoo Finance",
       12
     ],
     [
-      "BigGo Finance",
+      "Crypto News",
+      12
+    ],
+    [
+      "TradingView",
       11
     ],
     [
@@ -1213,20 +1224,16 @@
       11
     ],
     [
+      "BigGo Finance",
+      11
+    ],
+    [
+      "Cryptonews.net",
+      11
+    ],
+    [
       "The Defiant",
       10
-    ],
-    [
-      "Crypto News",
-      9
-    ],
-    [
-      "TradingView",
-      9
-    ],
-    [
-      "CoinLaw",
-      9
     ],
     [
       "CoinMarketCap",
@@ -1237,11 +1244,7 @@
       8
     ],
     [
-      "CryptoTicker.io",
-      8
-    ],
-    [
-      "Cryptonews.net",
+      "CoinLaw",
       8
     ],
     [
@@ -1249,8 +1252,12 @@
       7
     ],
     [
-      "FF News",
-      6
+      "Pluang",
+      7
+    ],
+    [
+      "CryptoTicker.io",
+      7
     ]
   ],
   "competitor_intelligence": [
@@ -1259,34 +1266,34 @@
       "tagline": "Incumbent self-custody and distribution benchmark",
       "threat_level": "CRITICAL",
       "rank": 1,
-      "mentions": 122,
-      "positive": 30,
-      "negative": 3,
-      "tier1": 15,
+      "mentions": 126,
+      "positive": 34,
+      "negative": 2,
+      "tier1": 16,
       "top_narrative": "General wallet coverage",
       "latest_articles": [
         {
-          "date": "2026-12-16T01:34:17+00:00",
-          "headline": "MetaMask MASK - Blockworks",
-          "source": "Blockworks",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQQThqOS1GOWhFY3F1OGRQTGoyMWRoTThJdnVMSW5CUk9zd0tER3BYQi04T2w5YWUwSlNxakVEZ2N0YUdyQTZlNzY1bXpvaU8wWmY2WmMzSVlaMzN2Y2REOFhxTGxJY2lTbGVXcGhn?oc=5",
+          "date": "2026-12-16T22:01:02+00:00",
+          "headline": "MetaMask Adds Direct ACH Deposits for Eligible U.S. Users - www.tokenpost.com",
+          "source": "www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tWUsxc0p6VXZyQTBDWXJGZDdWLW9GOHY0VV96MDVIWjg1eFBZSy1LNmJDT1RKSGYxaVdiR3BaeFVZalhXWmpIYzZPQ1NoMVB2cDBaRjJxRmE?oc=5",
+          "narrative": "QR payments",
+          "sentiment": "Neutral"
+        },
+        {
+          "date": "2026-12-16T21:56:08+00:00",
+          "headline": "MetaMask now accepts direct ACH payments into user wallets - Crypto Briefing",
+          "source": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCOHB3bGRHLUFXd3Q3TUZDb0tGdnBZOGI2d1VfWlQxMnhiTDBhbzRGTFNhS2hfeUhwQlliMUxUU3pkQ1QwNVRaOTNIUlVQMDRYa2NTMkYweGpmdUt0a0R6Z2RRRU9WZ0VoSmFYOXRB?oc=5",
           "narrative": "General wallet coverage",
           "sentiment": "Neutral"
         },
         {
-          "date": "2026-12-15T04:25:00+00:00",
-          "headline": "MetaMask to End Proprietary ETH Staking on January 31; Liquid Staking to Continue - BigGo Finance",
-          "source": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sbFpYMDBISTBzSEQwX1RaMXNQV2Rsb1dTU0xIa2JKY0lEN1pwVF9BSy1GOWRQMWZSVTRhZ3FUd0pKZzl3c19QOTZPc2FSMW9aUVcybnZOYWpsUW9ielFPa2FBdmdMVkdFS056UkdreWFhZ3pUVVE?oc=5",
-          "narrative": "General wallet coverage",
-          "sentiment": "Neutral"
-        },
-        {
-          "date": "2026-12-15T03:16:50+00:00",
-          "headline": "MetaMask Adds Robinhood Stock Tokens Through Arcus - The Defiant",
-          "source": "The Defiant",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0dwQ214RTVCeFB4VXpZR0x0Sk9VS0dVSl9mSGxZWDFFSHZaSXZnMHEwdEpvVkx0ZWlCMEhjWi1XRWVTYlhXQ3lPMTNLdXVyWUVuSmlZNHZ1aDhiZkVKZUctalpVRjRZbXJhbEFYVTItWXJVSW5BUEtSWnFrVG02NENxRTZYX2hYQ0E?oc=5",
-          "narrative": "General wallet coverage",
+          "date": "2026-12-16T16:50:52+00:00",
+          "headline": "MetaMask adds swaps for more than 250 Robinhood stock tokens via Arcus - Crypto Briefing",
+          "source": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43d04xMDNmOHEwRzVXenM5S2d6eS1CX0ktS0RFeUtkenpJMkpUOHgtRUxNSWRuWi1uVHRpMWNDVVFZZHdrNUliWkVlRnRUWEEzeDB5ZGNvUV9DaGhXRlpCU2lIOFJwUW5GVW42RDdsRVRrUGVCTnVMZ05PNA?oc=5",
+          "narrative": "Onchain trading / swaps",
           "sentiment": "Neutral"
         }
       ],
@@ -1297,12 +1304,28 @@
       "tagline": "Retail scale and wallet UX challenger",
       "threat_level": "CRITICAL",
       "rank": 3,
-      "mentions": 67,
-      "positive": 13,
-      "negative": 12,
+      "mentions": 69,
+      "positive": 14,
+      "negative": 13,
       "tier1": 2,
       "top_narrative": "General wallet coverage",
       "latest_articles": [
+        {
+          "date": "2026-12-16T00:00:00+00:00",
+          "headline": "Convert 0.01 TWT (Trust Wallet Token) to USD (United States Dollar) - Bybit",
+          "source": "Bybit",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UaGlLOEZtUkJtNnpIYjJyeUxjbWJWYkxWalZJc0k1ZFd6WlJwblJqMzFIeHdPQkJ5NTUzN3J1dTJhMkhUbHJybHF0eFF1T281bHMzOGxUT3BWOW52WEE?oc=5",
+          "narrative": "General wallet coverage",
+          "sentiment": "Neutral"
+        },
+        {
+          "date": "2026-12-15T06:16:41+00:00",
+          "headline": "Convert 10000 USD (United States Dollar) to TWT (Trust Wallet Token) - Bybit",
+          "source": "Bybit",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WRzh1SW55Ql90OG0zcXY4eVNHMGkwTXY0dERndG1wWnhUaXpZTXM2Q0RJdV9Pb2NqZlFDVDhsTTd2RkZBSHNRdlByd0x5TTdqRktIb3JVWHdtaGtaX2RB?oc=5",
+          "narrative": "General wallet coverage",
+          "sentiment": "Neutral"
+        },
         {
           "date": "2026-12-15T00:16:11+00:00",
           "headline": "Trust Wallet Token TWT - Blockworks",
@@ -1310,22 +1333,44 @@
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BZzJjTndPeEpMLTNrZTFub0J1R0I3QTNNaHdQb1kzZXpwNFRZWjJDb0RHWnFZdjVhQjIyNGhnX1pCNGtJZDh1d0tHcFIySXVuVjRIVlVJZWV2czNSSW1ZYndtWGNlMDdZYWI2YTRPbHRsb0U?oc=5",
           "narrative": "General wallet coverage",
           "sentiment": "Neutral"
-        },
+        }
+      ],
+      "verdict": "Direct narrative overlap with Bitget Wallet around general wallet coverage. Monitor positioning closely, as this is competing for the same media frame. Sentiment skews constructive, suggesting room for proactive counter-positioning."
+    },
+    {
+      "brand": "Coinbase Wallet / Base App",
+      "tagline": "US-regulated wallet and Base ecosystem gateway",
+      "threat_level": "CRITICAL",
+      "rank": 4,
+      "mentions": 38,
+      "positive": 7,
+      "negative": 1,
+      "tier1": 5,
+      "top_narrative": "General wallet coverage",
+      "latest_articles": [
         {
-          "date": "2026-12-14T02:20:56+00:00",
-          "headline": "Trust Wallet Token TWT - Blockworks",
-          "source": "Blockworks",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1MVpyTlFRcjRRdUE0b1E2NEhFbFNzZENmbmN2ODY1Y2h5N2JGTVJmMEJzaFV4Y05EckVDeFlfWjZwSkhvYWREN2ZlS1ZxekpEcU16YXktOW5VYldGRW5zd29KaTlzSXc3TmNiWG15ZkFMakZtU2IwS1ZTTQ?oc=5",
-          "narrative": "General wallet coverage",
-          "sentiment": "Neutral"
-        },
-        {
-          "date": "2026-12-14T02:03:30+00:00",
-          "headline": "Convert 1 NGN (Nigerian Naira) to TWT (Trust Wallet Token) - Bybit",
-          "source": "Bybit",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NMklGaVJrWjktWVZ6UjcwNzBzZmE2bGFVbmUxUGg1NFJVRk9pbXh1SzlZY2ZHTjJNRVBUTUlJaDlXRTZ1NUxndzRkWW5uNEZkNGozYVc4NA?oc=5",
+          "date": "2026-12-04T08:00:00+00:00",
+          "headline": "Coinbase connects AI agents to Coinbase Wallet for trading - Crypto Briefing",
+          "source": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yM2l4WXVhTHluU05LV2ZBSU9TWDQwODkxanlMX1RVcTBlZ0lOemZuTU1xS3MzRVFGR0xsY01TVldpaHJJcDk0VjJkVUxuajF2R1gyUldzSVZwUTNCOVRrZDhPTF9Pd2lpQ2dSa3Vkb3M4dXM?oc=5",
           "narrative": "AI / agentic finance",
           "sentiment": "Neutral"
+        },
+        {
+          "date": "2026-11-30T23:42:39+00:00",
+          "headline": "Coinbase Wallet introduces direct deposit feature for paychecks - Crypto Briefing",
+          "source": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nYnRXd29kc2FmeG1oZGxFLTlHeVN6UGQ0cmpSd1pWMlJJcTY2MThBeFVMLW1leDJQQnUycHhxa0JyRzcySVZRMmJqckZiYlNONFgzc2RycnZDUmtDS2dfWlZHR3Ryc19CdEVDZW5CMm0yTkZXMFRLOXFjZlo1Zw?oc=5",
+          "narrative": "QR payments",
+          "sentiment": "Positive"
+        },
+        {
+          "date": "2026-11-26T08:00:00+00:00",
+          "headline": "Coinbase Wallet Returns $250K in Trading Fee Rebates to Users - Bitcoin News",
+          "source": "Bitcoin News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSEdicnRSWG5maVQyVHFQWVg1VnF4a1kyc2lqXy0ta2Q1MjltTlNRbGJvTEF2NVhaVDJYRUxvTjdqa0xHSnJLUlRkb0ZNQ2N2ckh5X2VRbEVwQUExRUpoOWxabnZLdXJYbTJpNGxac3M5VUxnVlkzVzNGM29iVktsSWtYV1FyYXN1YnR2SGdhcXZtTE5BZW1pa3g0QUpmVjg?oc=5",
+          "narrative": "Onchain trading / swaps",
+          "sentiment": "Positive"
         }
       ],
       "verdict": "Direct narrative overlap with Bitget Wallet around general wallet coverage. Monitor positioning closely, as this is competing for the same media frame. Sentiment skews constructive, suggesting room for proactive counter-positioning."
@@ -1335,7 +1380,7 @@
       "tagline": "Solana-native wallet expanding cross-chain",
       "threat_level": "CRITICAL",
       "rank": 5,
-      "mentions": 25,
+      "mentions": 23,
       "positive": 11,
       "negative": 0,
       "tier1": 1,
@@ -1369,49 +1414,11 @@
       "verdict": "Direct narrative overlap with Bitget Wallet around general wallet coverage. Monitor positioning closely, as this is competing for the same media frame. Sentiment skews constructive, suggesting room for proactive counter-positioning."
     },
     {
-      "brand": "Coinbase Wallet / Base App",
-      "tagline": "US-regulated wallet and Base ecosystem gateway",
-      "threat_level": "HIGH",
-      "rank": 4,
-      "mentions": 36,
-      "positive": 6,
-      "negative": 1,
-      "tier1": 5,
-      "top_narrative": "Onchain trading / swaps",
-      "latest_articles": [
-        {
-          "date": "2026-11-30T23:42:39+00:00",
-          "headline": "Coinbase Wallet introduces direct deposit feature for paychecks - Crypto Briefing",
-          "source": "Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nYnRXd29kc2FmeG1oZGxFLTlHeVN6UGQ0cmpSd1pWMlJJcTY2MThBeFVMLW1leDJQQnUycHhxa0JyRzcySVZRMmJqckZiYlNONFgzc2RycnZDUmtDS2dfWlZHR3Ryc19CdEVDZW5CMm0yTkZXMFRLOXFjZlo1Zw?oc=5",
-          "narrative": "QR payments",
-          "sentiment": "Positive"
-        },
-        {
-          "date": "2026-11-26T08:00:00+00:00",
-          "headline": "Coinbase Wallet Returns $250K in Trading Fee Rebates to Users - Bitcoin News",
-          "source": "Bitcoin News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSEdicnRSWG5maVQyVHFQWVg1VnF4a1kyc2lqXy0ta2Q1MjltTlNRbGJvTEF2NVhaVDJYRUxvTjdqa0xHSnJLUlRkb0ZNQ2N2ckh5X2VRbEVwQUExRUpoOWxabnZLdXJYbTJpNGxac3M5VUxnVlkzVzNGM29iVktsSWtYV1FyYXN1YnR2SGdhcXZtTE5BZW1pa3g0QUpmVjg?oc=5",
-          "narrative": "Onchain trading / swaps",
-          "sentiment": "Positive"
-        },
-        {
-          "date": "2026-11-25T08:00:00+00:00",
-          "headline": "Coinbase Wallet adds USDC paycheck deposits on Base - Crypto News",
-          "source": "Crypto News",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZZVVwSVpvNE0tckNNNEFPZXNhaDJXd0VwRFV3dy0xRS0tS20tcjVRd0UtZDlhR3NfTjNjZUxPVUF6Q1Q2V0dYX1BHOHduRVhoSHd2R1N0UVBRM0RYTFJyNDZaYm5WQlRsU0RkczNxMzhkVkk?oc=5",
-          "narrative": "QR payments",
-          "sentiment": "Positive"
-        }
-      ],
-      "verdict": "Owns visibility around onchain trading / swaps, a strategically relevant wallet narrative. Useful benchmark for Bitget Wallet proof points and media hooks. Sentiment skews constructive, suggesting room for proactive counter-positioning."
-    },
-    {
       "brand": "OKX Wallet",
       "tagline": "Exchange-backed Web3 wallet and DEX thesis",
       "threat_level": "MONITOR",
       "rank": 6,
-      "mentions": 6,
+      "mentions": 7,
       "positive": 2,
       "negative": 0,
       "tier1": 0,
@@ -1448,31 +1455,70 @@
   "last_24h": {
     "articles": [
       {
-        "date": "2026-12-16T01:34:17+00:00",
-        "source": "Blockworks",
-        "headline": "MetaMask MASK - Blockworks",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQQThqOS1GOWhFY3F1OGRQTGoyMWRoTThJdnVMSW5CUk9zd0tER3BYQi04T2w5YWUwSlNxakVEZ2N0YUdyQTZlNzY1bXpvaU8wWmY2WmMzSVlaMzN2Y2REOFhxTGxJY2lTbGVXcGhn?oc=5",
+        "date": "2026-12-16T22:01:02+00:00",
+        "source": "www.tokenpost.com",
+        "headline": "MetaMask Adds Direct ACH Deposits for Eligible U.S. Users - www.tokenpost.com",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tWUsxc0p6VXZyQTBDWXJGZDdWLW9GOHY0VV96MDVIWjg1eFBZSy1LNmJDT1RKSGYxaVdiR3BaeFVZalhXWmpIYzZPQ1NoMVB2cDBaRjJxRmE?oc=5",
+        "brand": "MetaMask",
+        "narrative": "QR payments",
+        "sentiment": "Neutral"
+      },
+      {
+        "date": "2026-12-16T21:56:08+00:00",
+        "source": "Crypto Briefing",
+        "headline": "MetaMask now accepts direct ACH payments into user wallets - Crypto Briefing",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCOHB3bGRHLUFXd3Q3TUZDb0tGdnBZOGI2d1VfWlQxMnhiTDBhbzRGTFNhS2hfeUhwQlliMUxUU3pkQ1QwNVRaOTNIUlVQMDRYa2NTMkYweGpmdUt0a0R6Z2RRRU9WZ0VoSmFYOXRB?oc=5",
         "brand": "MetaMask",
         "narrative": "General wallet coverage",
         "sentiment": "Neutral"
       },
       {
-        "date": "2026-12-15T12:59:54+00:00",
-        "source": "FF News",
-        "headline": "Bitget Wallet and Reap Launch USD Visa Credit Card to Bridge Stablecoins and Commerce - FF News",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc0dHZ3JnanVCSEV3aHZVdjhEZWUwbEpTS2p3Q2RGenBvVVpCVGJRVkRtVFRITW1qSm9tdjhWaU1salRzRTNGQWpOdUhJZU5iRGlXODRaLU1WU3NNVzFlVlgtQkhHYnoybXRYY3FuZjhrOHNBeVJOQzRRd09NWTUxQnNfQ25pVTlvRU44UWVMclFLVlpOQjFUTE52T1ZDcDIwemZJZTNFTjQ?oc=5",
+        "date": "2026-12-16T16:50:52+00:00",
+        "source": "Crypto Briefing",
+        "headline": "MetaMask adds swaps for more than 250 Robinhood stock tokens via Arcus - Crypto Briefing",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43d04xMDNmOHEwRzVXenM5S2d6eS1CX0ktS0RFeUtkenpJMkpUOHgtRUxNSWRuWi1uVHRpMWNDVVFZZHdrNUliWkVlRnRUWEEzeDB5ZGNvUV9DaGhXRlpCU2lIOFJwUW5GVW42RDdsRVRrUGVCTnVMZ05PNA?oc=5",
+        "brand": "MetaMask",
+        "narrative": "Onchain trading / swaps",
+        "sentiment": "Neutral"
+      },
+      {
+        "date": "2026-12-16T14:55:00+00:00",
+        "source": "FinancialContent",
+        "headline": "Bitget Wallet taps Reap to turn crypto balances into Visa purchases - FinancialContent",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMU94cnFQWHNmZ0ZSVjR2VC0zZUxsOHRxSUJwaW04WjJUQXFtaHozeWoyWEJ3N01Zclliamw4VkJzTmcxVTN1WVBRS1Q5RDdPd2tHdFBScndKNDJFOVNKU3VEejh3a2tJbzhnMkk0dXJpWGNBSlkxOXZJblZMRnpKS0FxaVZNYnVGdlQ1d0tPU1RvdkJ2SVY3VmxSWEdxU09tRnNYVVM3V2xhMUFjeldxanVDR2FvNHBDUFo0S05Kb1lVMnM1cjVkb3dxTmE0YU94RVdMMEg5YmY?oc=5",
         "brand": "Bitget Wallet",
         "narrative": "Crypto card",
+        "sentiment": "Neutral"
+      },
+      {
+        "date": "2026-12-16T14:37:55+00:00",
+        "source": "GlobeNewswire",
+        "headline": "Bitget Wallet and Reap Partner to Scale Stablecoin Payments - GlobeNewswire",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONXdxYTJ2V1VSRnlaRzZFMjkzWll0Tm5fbmQ5cHdkT05RRXdlMXhPdmp5YW5aRGhiZWJicFlvRkk5bjJaNXlteFpJdXpjWXdvZm1jT19JLW40aXVObDV5cVFhbVBZeDF4ZVhReTZjWF9jakV1SnQ3MGI1ZXkwbW5ZREpJNjBUTDFEVHNIMVhWcWl1UUMyQzlYaklzaXpCVklUU1JCT21OTzBRYUtoUzhBdHZpVVpDdDZyZHNsV2JTUVhkdk1nbTZRaWNFMA?oc=5",
+        "brand": "Bitget Wallet",
+        "narrative": "Stablecoin payments",
+        "sentiment": "Positive"
+      },
+      {
+        "date": "2026-12-16T13:02:33+00:00",
+        "source": "TradingView",
+        "headline": "JUST Was Integrated with Metamask - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2NyejhURDFtakhiQWszOU4weWNFWExhQTFkQ01LdldoUFA5Z0hjSGJQSmQ0UVNBUTJScGw1Vlh2RjFMOGhDczRTcHpnM0lrb0dhLWxERjkta2tYb1hPMmdUM2lEa211Szc4a0Q1QnYzUVdsUW0wLUdmQWdBeTZndFZGUGhtNnNPNGhwTV9TME1raVVRRUE?oc=5",
+        "brand": "MetaMask",
+        "narrative": "Onchain trading / swaps",
         "sentiment": "Positive"
       }
     ],
     "narratives": {
+      "QR payments": 1,
       "General wallet coverage": 1,
-      "Crypto card": 1
+      "Onchain trading / swaps": 2,
+      "Crypto card": 1,
+      "Stablecoin payments": 1
     },
     "brands": {
-      "MetaMask": 1,
-      "Bitget Wallet": 1
+      "MetaMask": 4,
+      "Bitget Wallet": 2
     }
   }
 }
